@@ -6,9 +6,9 @@ This project analyzes financial transaction data to identify behavioral patterns
 The analysis follows an end-to-end business intelligence workflow using Python, SQL, Excel, and Power BI to uncover fraud trends, engineer behavioral risk features, and build an interactive dashboard for fraud monitoring and decision-making.
 
 ## Tools Used
-Python (Pandas, Matplotlib, Seaborn): Data cleaning, exploratory data analysis (EDA), feature engineering, fraud signal creation, and behavioral analysis
-SQL (SQL Server Management Studio): Data modeling, conditional aggregation, fraud segmentation, risk scoring logic, and analytical querying
-Excel: PivotTable analysis, fraud rate calculations, lightweight aggregation, and supporting visualizations
+Python (Pandas, Matplotlib, Seaborn): Data cleaning, exploratory data analysis (EDA), feature engineering, fraud signal creation, and behavioral analysis          
+SQL (SQL Server Management Studio): Data modeling, conditional aggregation, fraud segmentation, risk scoring logic, and analytical querying         
+Excel: PivotTable analysis, fraud rate calculations, lightweight aggregation, and supporting visualizations                       
 Power BI: Interactive dashboards, KPI reporting, behavioral analysis, and fraud risk visualization
 
 ## Key Findings
